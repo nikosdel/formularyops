@@ -1,0 +1,20 @@
+# Local learning setup: ignored so it stays the same on every branch
+.claude/
+.learning/
+
+# Secrets
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Python / Node
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+
+# Downloaded data
+data/
