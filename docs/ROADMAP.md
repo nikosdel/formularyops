@@ -4,7 +4,7 @@ Each step is one branch, merged into `main` by pull request.
 
 | Step | Branch | Result | Status |
 |---|---|---|---|
-| 1 | `step-01-api-docker` | FastAPI service and Postgres running in Docker Compose | Planned |
+| 1 | `step-01-api-docker` | FastAPI service and Postgres running in Docker Compose | Done |
 | 2 | `step-02-ci` | GitHub Actions runs linting, tests and an image build | Planned |
 | 3 | `step-03-catalogue-audit` | Service catalogue, asset inventory and audit log API, with migrations | Planned |
 | 4 | `step-04-web` | React website for the catalogue and inventory | Planned |
