@@ -22,7 +22,7 @@ def test_ready_returns_503_when_database_is_down(monkeypatch):
     response = client.get("/ready")
 
     assert response.status_code == 503
-    assert response.json() == {"status": "not ready","database":'unavailable'}
+    assert response.json() == {"status": "not ready", "database": "unavailable"}
 
 
 def test_health_does_not_need_the_database(monkeypatch):
